@@ -1,0 +1,1 @@
+{ "name": "statusboard", "version": "1.0.0", "description": "Status page library: uptime windows, incident detection from raw checks, daily bars, SLA error budgets and a markdown report.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8792" }, "license": "MIT" }

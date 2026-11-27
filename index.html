@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StatusBoard</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="2" y="14" width="5" height="10" rx="2" fill="currentColor"/><rect x="10" y="8" width="5" height="16" rx="2" fill="currentColor"/><rect x="18" y="3" width="5" height="21" rx="2" fill="var(--ok)"/></svg>StatusBoard</div>
+<div class="r"><select id="target"><option>99.5</option><option selected>99.9</option><option>99.99</option></select><select id="win"><option value="30">30 days</option><option value="90" selected>90 days</option></select><button id="theme" aria-label="Toggle theme">◐</button></div></header>
+<main><div id="banner" class="banner"></div>
+<div class="grid"><section id="svc" class="col"></section><aside><div class="card"><h2>Incidents</h2><div id="inc"></div></div></aside></div></main>
+<script type="module" src="app.js"></script></body></html>
